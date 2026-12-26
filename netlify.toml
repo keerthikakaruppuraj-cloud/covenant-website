@@ -1,0 +1,17 @@
+[build]
+command = "unzip -q upload-this.zip && node covenant-website/build.mjs"
+publish = "covenant-website/dist"
+
+[build.environment]
+NODE_VERSION = "22"
+
+[[redirects]]
+from = "/anthem"
+to = "/covenant-the-spirit-of-tomorrow/"
+status = 301
+
+[[headers]]
+for = "/*"
+[headers.values]
+Referrer-Policy = "strict-origin-when-cross-origin"
+X-Content-Type-Options = "nosniff"
