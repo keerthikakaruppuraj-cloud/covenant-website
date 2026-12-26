@@ -1,5 +1,5 @@
 [build]
-command = "unzip -q upload-this.zip && node covenant-website/build.mjs"
+command = "unzip -q upload-this.zip && node covenant-website/build.mjs && echo 'google-site-verification: googledc1af45860572ef1.html' > covenant-website/dist/googledc1af45860572ef1.html"
 publish = "covenant-website/dist"
 
 [build.environment]
